@@ -1,0 +1,419 @@
+/* ===== Mobile (768px - 1024px) ===== */
+
+@media (max-width: 768px) {
+  .container {
+    margin: 1rem 1rem auto 0.5rem;
+  }
+  .burger-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    z-index: 2;
+    cursor: pointer;
+    margin-right: 1rem;
+  }
+
+  .burger-menu__bar {
+    height: 0.3rem;
+    width: 4.375rem;
+    background-color: var(--color-text);
+    transition: var(--transition-timing);
+  }
+
+  .header:has(.burger-menu__checkbox:checked) .burger-menu__bar:nth-child(1) {
+    transform: translateY(10px) rotate(40deg);
+  }
+
+  .header:has(.burger-menu__checkbox:checked) .burger-menu__bar:nth-child(2) {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .header:has(.burger-menu__checkbox:checked) .burger-menu__bar:nth-child(3) {
+    transform: translateY(-10px) rotate(-40deg);
+  }
+
+  .navigation__links {
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+
+    top: 4rem;
+    right: 1rem;
+    background-color: var(--color-background);
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    z-index: 1;
+  }
+
+  .navigation--section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .header {
+    order: 2;
+  }
+  .navigation__auth {
+    order: 1;
+  }
+
+  .header:has(.burger-menu__checkbox:checked) .navigation__links {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navigation__auth__sign-in,
+  .navigation__auth__sign-up {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+  }
+
+  /* description--section  */
+  .description--section {
+    flex-direction: column;
+    margin-top: 2rem;
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .description__header {
+    font-size: 3rem;
+    line-height: 45px;
+    margin-bottom: 1.5rem;
+  }
+
+  .description__paragraph {
+    margin-bottom: 2.5rem;
+  }
+
+  .description__button {
+    width: 100%;
+    height: 5rem;
+    margin-bottom: 1rem;
+  }
+
+  .description__img {
+    padding-left: 0;
+    margin-top: 4rem;
+    max-width: 30rem;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .description__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .description__box {
+    height: auto;
+  }
+
+  .description__items {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .description__item:not(:last-child) {
+    border-right: none;
+    border-bottom: 3px solid var(--color-border-inside-box);
+    height: auto;
+    width: 100%;
+    padding-right: 0;
+    margin-right: 0;
+    padding-bottom: 2rem;
+    margin-bottom: 0;
+  }
+
+  /* Benefits Section */
+  .benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .benefits__img {
+    width: 60%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  .benefits__description {
+    margin-top: 0;
+    padding: 1rem 1rem;
+  }
+
+  /* Plans Section */
+  .plans {
+    padding: 0 2rem;
+  }
+  .section-title {
+    font-size: 2.5rem;
+    line-height: 35px;
+  }
+  .section-text {
+    margin-bottom: 3rem;
+  }
+  .plans-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .first,
+  .second {
+    margin-top: 3rem;
+  }
+  .plan button {
+    width: 100%;
+  }
+
+  .global-title {
+    padding-top: 5rem;
+    font-size: 2.5rem;
+    line-height: 35px;
+  }
+  .global-text {
+    padding-bottom: 0;
+  }
+
+  /*  Customers Section*/
+
+  .customer {
+    min-width: 28rem;
+  }
+
+  /* Carousel */
+
+  .carousel {
+    margin: 2rem 1rem;
+  }
+
+  /*subscribe-section  */
+  .subscribe-section {
+    padding: 4rem 2rem;
+  }
+  .subscribe-card {
+    position: relative;
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 4rem;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+  .subscribe-btn {
+    width: 100%;
+    padding: 1.8rem 2rem;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 4rem 2rem;
+  }
+  .footer-container {
+    flex-direction: column;
+    gap: 4rem;
+    margin: 0;
+  }
+  .footer-brand {
+    max-width: 100%;
+    order: 2;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 4rem;
+    order: 1;
+  }
+}
+
+/* ===== Tablet (768px - 1023px) ===== */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    padding: 0 3rem;
+  }
+
+  /* Navigation */
+  .navigation {
+    gap: 4rem;
+  }
+
+  .navigation__links {
+    gap: 2rem;
+  }
+
+  .navigation__auth__sign-up {
+    padding: 1rem 2.5rem;
+  }
+
+  /* Description */
+  .description--section {
+    padding-top: 5rem;
+    gap: 2rem;
+  }
+
+  .description__header {
+    font-size: 3.5rem;
+    line-height: 55px;
+  }
+
+  .description__img {
+    max-width: 40rem;
+    padding-left: 2rem;
+  }
+
+  .description__button {
+    width: 20rem;
+  }
+
+  /* Description Box */
+
+  .description__items {
+    flex-direction: row;
+    padding: 2rem 3rem;
+  }
+  .description__item:not(:last-child) {
+    border-bottom: none;
+    height: 10rem;
+    border-right: 3px solid var(--color-border-inside-box);
+    padding-right: 5rem;
+    margin-right: 5rem;
+    width: auto;
+    padding-bottom: 0;
+  }
+
+  /* Benefits */
+  .benefits {
+    gap: 6rem;
+  }
+
+  .benefits__img {
+    width: 35rem;
+    height: auto;
+  }
+
+  /* Plans */
+  .plans {
+    padding: 0 4rem;
+  }
+
+  .plans-container {
+    gap: 2rem;
+  }
+
+  .plan {
+    padding: 3rem 2rem;
+  }
+
+  .plan button {
+    padding: 1rem 2rem;
+    width: 100%;
+  }
+
+  .first,
+  .second {
+    margin-top: 6rem;
+  }
+
+  /* Customers */
+  .customer {
+    min-width: 30rem;
+  }
+
+  /* Subscribe */
+  .subscribe-card {
+    padding: 4rem;
+  }
+
+  .subscribe-title {
+    font-size: 2.5rem;
+    line-height: 38px;
+  }
+
+  .subscribe-btn {
+    padding: 1.5rem 3rem;
+    white-space: nowrap;
+  }
+
+  /* Footer */
+  .footer-container {
+    gap: 5rem;
+    margin: 0 2rem;
+  }
+
+  .footer-links {
+    gap: 4rem;
+  }
+}
+
+/* ===== Laptop (1024px - 1440px) ===== */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .container {
+    padding: 0 4rem;
+  }
+
+  /* Navigation */
+  .navigation {
+    gap: 6rem;
+  }
+
+  .navigation__links {
+    gap: 3rem;
+  }
+
+  /* Description */
+  .description__header {
+    font-size: 4rem;
+    line-height: 60px;
+  }
+
+  .description__img {
+    max-width: 50rem;
+  }
+
+  /* Benefits */
+  .benefits {
+    gap: 10rem;
+  }
+
+  /* Plans */
+  .plans {
+    padding: 0 8rem;
+  }
+
+  .plans-container {
+    gap: 3rem;
+  }
+
+  /* carousel */
+  .carousel {
+    margin: 5rem 1rem;
+  }
+
+  /* Subscribe */
+  .subscribe-card {
+    padding: 5rem 6rem;
+  }
+
+  /* Footer */
+  .footer-container {
+    gap: 8rem;
+  }
+
+  .footer-links {
+    gap: 5rem;
+  }
+}
